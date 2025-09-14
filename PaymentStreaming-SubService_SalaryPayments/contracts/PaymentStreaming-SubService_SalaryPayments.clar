@@ -219,7 +219,6 @@
         (ok { claimed: claimable-result, net-received: net-amount, fee: protocol-fee })
     )
 )
-
 ;; Cancel a stream (only sender can cancel)
 (define-public (cancel-stream (stream-id uint) (current-time uint))
     (let (
