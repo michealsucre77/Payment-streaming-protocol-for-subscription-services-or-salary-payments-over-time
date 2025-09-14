@@ -129,7 +129,6 @@
         (ok (- current-balance amount))
     )
 )
-
 ;; Create a new payment stream
 (define-public (create-stream 
     (recipient principal) 
