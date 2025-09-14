@@ -289,7 +289,6 @@
         (ok new-rate)
     )
 )
-
 ;; Emergency pause stream (owner only)
 (define-public (emergency-pause-stream (stream-id uint))
     (let (
