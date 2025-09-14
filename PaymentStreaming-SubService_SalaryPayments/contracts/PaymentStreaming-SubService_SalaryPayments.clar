@@ -280,7 +280,6 @@
         })
     )
 )
-
 ;; Update protocol fee rate (owner only)
 (define-public (set-protocol-fee-rate (new-rate uint))
     (begin
