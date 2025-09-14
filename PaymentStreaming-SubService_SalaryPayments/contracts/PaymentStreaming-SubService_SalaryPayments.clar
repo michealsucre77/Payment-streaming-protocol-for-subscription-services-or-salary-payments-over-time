@@ -179,7 +179,6 @@
         (ok stream-id)
     )
 )
-
 ;; Claim available tokens from a stream
 (define-public (claim-stream (stream-id uint) (current-time uint))
     (let (
